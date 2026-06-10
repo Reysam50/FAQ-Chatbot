@@ -1,0 +1,4 @@
+customtkinter 
+nltk 
+scikit-learn
+pyinstaller
